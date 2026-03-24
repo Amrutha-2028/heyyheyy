@@ -1,0 +1,18 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://drusls0ii7iu4"]
+
+[ext_resource type="Texture2D" uid="uid://e14fcjyseu5n" path="res://brackeys_platformer_assets (2)/sprites/PhoneBoss.png" id="1_inmi6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6j8ot"]
+atlas = ExtResource("1_inmi6")
+region = Rect2(0, 0, 383, 411)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6j8ot")
+}],
+"loop": true,
+"name": &"default",
+"speed": 1.0
+}]
